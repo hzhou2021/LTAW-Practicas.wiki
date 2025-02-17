@@ -1,6 +1,7 @@
 # [Página Principal](https:github.com/hzhou2021/LTAW‐Practicas/wiki)
 
-### ## Documentación
+
+## Documentación
 
 * Practica 1
 * Practica 2
