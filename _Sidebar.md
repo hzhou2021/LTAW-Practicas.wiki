@@ -1,4 +1,4 @@
-# [Página Principal](https:github.com/hzhou2021/LTAW‐Practicas/wiki)
+# [Página Principal](https://github.com/hzhou2021/LTAW-Practicas/wiki)
 
 ### Documentación
 
