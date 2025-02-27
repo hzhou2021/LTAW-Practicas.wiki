@@ -21,18 +21,17 @@ P1/
 │   ├── eldenring.html
 │   ├── minecraft.html
 │   ├── fifa.html
-│   ├── img/
-│   │   ├── cs.jpeg
-│   │   ├── lol.jpeg
-│   │   ├── Cuphead.jpeg
-│   │   ├── eldenring.jpeg
-│   │   ├── minecraft.jpeg
-│   │   ├── fifa.jpeg
+│   ├── cs.jpeg
+│   ├── lol.jpeg
+│   ├── Cuphead.jpeg
+│   ├── eldenring.jpeg
+│   ├── minecraft.jpeg
+│   ├── fifa.jpeg
 ├── tienda.js
 ```
 
 ## Instalación y Ejecución
-1. Asegúrate de tener instalado **Node.js** en tu sistema.
+1. Tener instalado **Node.js** en tu sistema.
 2. Coloca todos los archivos en una carpeta y accede a ella desde la terminal.
 3. Ejecuta el servidor con:
    ```sh
@@ -47,10 +46,13 @@ P1/
 - Manejo de errores con una página 404 personalizada.
 - Lista de productos con enlaces a sus respectivas páginas.
 
+
 ## Mejoras Implementadas
-- Diseño responsivo con CSS moderno.
+- Diseño responsivo con CSS.
 - Animaciones en la cabecera.
-- Listado de archivos en `/ls` para ver los ficheros en la carpeta principal.
+- listado de todos los ficheros que están en la misma carpeta que nuestra página principal.
+- Uso de favicon.ico para el diseño de la página.
+- Se ha añadido 3 productos más para la página.
 
 ---
 
