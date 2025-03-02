@@ -50,7 +50,7 @@ P1/
 ## Mejoras Implementadas
 - Diseño responsivo con CSS.
 - Animaciones en la cabecera.
-- listado de todos los ficheros que están en la misma carpeta que nuestra página principal.
+- listado de todos los ficheros que están en la misma carpeta de nuestra página principal (/ls)
 - Uso de favicon.ico para el diseño de la página.
 - Se ha añadido 3 productos más para la página.
 
