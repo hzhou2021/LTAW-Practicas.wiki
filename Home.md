@@ -7,8 +7,7 @@
 
 # Contenido
  * [CV](#CV)
- * 
- * 
+ * [EQUIPO](#EQUIPO)
  * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
  * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
  * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
@@ -25,12 +24,21 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
  * Al menos una tabla
 
 # CV
-Hola! Soy Franchesco Zhou, naci en italia y me encuentro actualmente en españa, estudiando una ingenieria de telecomunicaciones especializada en audio y video. 
+Hola! Soy Franchesco Zhou, naci en italia y me encuentro actualmente en españa, estudiando una ingenieria de telecomunicaciones especializada en audio y video.
 
 ### Mis aficiones
 Me encanta el mundo de los videojuegos, principalmente juego a juegos competitivos como  ![counter strike](https://img.shields.io/badge/Counter_Strike-000000?style=for-the-badge&logo=counter-strike&logoColor=white)
 
 ### Mi contacto 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hzhou04/)
+
+# EQUIPO 
+|---------|-------|------|------|------|
+|         | Col 1 | Col 2| Col 3| Col4 |
+|---------|-------|------|------|------|
+|  Fila 1 |   1   |   2  |   3  |  4   |
+|  Fila 2 |   2   |   4  |   6  |  8   |
+|  Fila 3 |   3   |   6  |   9  |  12  |
+|---------|-------|------|------|------|
 
 
