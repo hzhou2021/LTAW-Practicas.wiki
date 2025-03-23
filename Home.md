@@ -7,7 +7,7 @@
 
 # Contenido
  * [CV](#CV)
- * [EQUIPO](#EQUIPO)
+ * [EQUIPO](#Mi-EQUIPO)
  * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
  * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
  * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
@@ -32,7 +32,7 @@ Me encanta el mundo de los videojuegos, principalmente juego a juegos competitiv
 ### Mi contacto 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hzhou04/)
 
-# EQUIPO 
+# Mi EQUIPO 
 |         | ESPECIFICACIOENS |
 |---------|------------------|
 |  PANTALLA |   15.6" FHD (1920*1080), 144Hz 72%NTSC IPS-Level   |
