@@ -1,6 +1,6 @@
 # Welcome to the *LTAW-Practicas WIKI*!
 
-![ERROR](https://github.com/hzhou2021/LTAW-Practicas/blob/main/P0/Ejercicio2-img1.gif)
+![ERROR](https://github.com/hzhou2021/LTAW-Practicas/blob/main/P0/wiki/Portada.svg)
 
 
 # Enunciado Práctica 0 (ESPECIFICACIONES)
