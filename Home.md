@@ -2,6 +2,8 @@
 
 ![ERROR](https://github.com/hzhou2021/LTAW-Practicas/blob/main/P0/wiki/Portada.svg)
 
+### Aquí mostrale las practicas que he ido haciendo en la asignatura de LTAW: [link](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
+
 
 # Enunciado Práctica 0 (ESPECIFICACIONES)
 Crea la wiki asociada a tu repositorio LTAW-Practicas. La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
