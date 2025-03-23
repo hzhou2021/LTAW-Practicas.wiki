@@ -15,7 +15,7 @@
 Hola! Soy **Franchesco Zhou**, nací en *italia* y me encuentro actualmente en españa, estudiando una ingenieria de telecomunicaciones especializada en audio y video.
 
 ### Mis aficiones
-Me encanta el mundo de los videojuegos, principalmente juego a juegos competitivos como  ![counter strike](https://img.shields.io/badge/Counter_Strike-000000?style=for-the-badge&logo=counter-strike&logoColor=white)
+Me encanta el mundo de los videojuegos, principalmente juegos competitivos como  ![counter strike](https://img.shields.io/badge/Counter_Strike-000000?style=for-the-badge&logo=counter-strike&logoColor=white)
 
 ### Mi contacto 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hzhou04/)
@@ -35,7 +35,7 @@ Mi equipo es un portatil, en concreto este [MODELO](https://es.msi.com/Laptop/Ka
 
 # AUTOR
 
-[hzhou2021](https://github.com/hzhou2021)
+[![hzhou2021](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hzhou2021)
 
 # LICENCIA 
 ![I](https://github.com/hzhou2021/LTAW-Practicas/blob/main/P0/wiki/Logo-cc-by-sa.svg)
