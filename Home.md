@@ -5,11 +5,9 @@
 ### Aquí mostrale las practicas que he ido haciendo en la asignatura de [LTAW](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
 
 
-# Enunciado Práctica 0 (ESPECIFICACIONES)
-Crea la wiki asociada a tu repositorio LTAW-Practicas. La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
-
- * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
- * Índice de contenido: Enlaces a las diferentes secciones de la página principal
+# Contenido
+ * [CV](#CV)
+ * 
  * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
  * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
  * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
@@ -25,7 +23,7 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
  * Enlaces
  * Texto en negrita y en cursiva
  * Al menos una tabla
-Las imágenes usadas en la documentación de cada prácticas se situarán en la carpeta wiki que se creará dentro de cada práctica. Así, las imágenes a utilizar en la página principal de la wiki (que estamos creando en la práctica 0), estarán alojadas en la carpeta P0/wiki. Las de la práctica 1 estarán en P1/wiki, las de la 2 en P2/wiki, etc...
 
-TODAS las imágenes usadas deben estar alojadas en tu repositorio
+# CV
+Hola! Soy Franchesco Zhou, naci en italia y me encuentro actualmente en españa, estudiando una ingenieria de telecomunicaciones especializada en audio y video. 
 
