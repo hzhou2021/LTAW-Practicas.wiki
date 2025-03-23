@@ -8,8 +8,8 @@
 # Contenido
  * [CV](#CV)
  * [EQUIPO](#Mi-EQUIPO)
- * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la  *  *  
- * licencia libre CC-By-SA)
+ * [AUTOR](#AUTOR)
+ * [LICENCIA](#LICENCIA)
 
 # CV
 Hola! Soy **Franchesco Zhou**, nací en *italia* y me encuentro actualmente en españa, estudiando una ingenieria de telecomunicaciones especializada en audio y video.
@@ -32,5 +32,12 @@ Mi equipo es un portatil, en concreto este [MODELO](https://es.msi.com/Laptop/Ka
 
 > [!NOTE]  
 > S.O: WINDOWS 10 
+
+#AUTOR
+
+[hzhou2021](https://github.com/hzhou2021)
+
+#LICENCIA 
+![I](https://github.com/hzhou2021/LTAW-Practicas/blob/main/P0/wiki/Logo-cc-by-sa.svg)
 
 
