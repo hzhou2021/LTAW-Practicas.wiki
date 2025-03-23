@@ -28,7 +28,7 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
 Hola! Soy Franchesco Zhou, naci en italia y me encuentro actualmente en españa, estudiando una ingenieria de telecomunicaciones especializada en audio y video. 
 
 ### Mis aficiones
-Me encanta el mundo de los videojuegos, principalmente juego a juegos competitivos como  ![counter strike](https://img.shields.io/badge/Counter_Strike-000000?style=for-the-badge&logo=counter-strike&logoColor=white
+Me encanta el mundo de los videojuegos, principalmente juego a juegos competitivos como  ![counter strike](https://img.shields.io/badge/Counter_Strike-000000?style=for-the-badge&logo=counter-strike&logoColor=white)
 
 ### Mi contacto 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hzhou04/)
