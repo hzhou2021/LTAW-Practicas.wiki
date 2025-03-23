@@ -30,6 +30,6 @@ Mi equipo es un portatil, en concreto este [MODELO](https://es.msi.com/Laptop/Ka
 |  GPU |   RTX3050, GDDR6 4GB   |
 |  RAM  |   DDR IV 8GB*2 (3200MHz)   |
 
-> [!SOFTWARE: WINDOWS 10]  
+> [!SOFTWARE]  
 
 
