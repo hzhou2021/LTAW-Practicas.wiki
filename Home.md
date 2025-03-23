@@ -33,12 +33,13 @@ Me encanta el mundo de los videojuegos, principalmente juego a juegos competitiv
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hzhou04/)
 
 # EQUIPO 
-|---------|-------|------|------|------|
-|         | Col 1 | Col 2| Col 3| Col4 |
-|---------|-------|------|------|------|
-|  Fila 1 |   1   |   2  |   3  |  4   |
-|  Fila 2 |   2   |   4  |   6  |  8   |
-|  Fila 3 |   3   |   6  |   9  |  12  |
-|---------|-------|------|------|------|
+|---------|------------------|
+|         | ESPECIFICACIOENS |
+|---------|------------------|
+|  PANTALLA |   15.6" FHD (1920*1080), 144Hz 72%NTSC IPS-Level   |
+|  DISCO |   1TB NVMe PCIe Gen3x4 SSD   |
+|  CPU |    11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz   2.30 GHz  |
+|  GPU |   RTX3050, GDDR6 4GB   |
+|  RAM  |   DDR IV 8GB*2 (3200MHz)   |
 
 
