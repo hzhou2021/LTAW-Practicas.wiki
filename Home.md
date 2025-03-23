@@ -12,7 +12,7 @@
  * licencia libre CC-By-SA)
 
 # CV
-Hola! Soy **Franchesco Zhou**, naci en *italia* y me encuentro actualmente en españa, estudiando una ingenieria de telecomunicaciones especializada en audio y video.
+Hola! Soy **Franchesco Zhou**, nací en *italia* y me encuentro actualmente en españa, estudiando una ingenieria de telecomunicaciones especializada en audio y video.
 
 ### Mis aficiones
 Me encanta el mundo de los videojuegos, principalmente juego a juegos competitivos como  ![counter strike](https://img.shields.io/badge/Counter_Strike-000000?style=for-the-badge&logo=counter-strike&logoColor=white)
@@ -29,5 +29,9 @@ Mi equipo es un portatil, en concreto este [MODELO](https://es.msi.com/Laptop/Ka
 |  CPU |    11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz   2.30 GHz  |
 |  GPU |   RTX3050, GDDR6 4GB   |
 |  RAM  |   DDR IV 8GB*2 (3200MHz)   |
+
+---
+> **_SOFTWARE:_ WINDOW 10**  
+---
 
 
