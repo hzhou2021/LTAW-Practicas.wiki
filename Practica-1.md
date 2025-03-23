@@ -1,12 +1,21 @@
 # Documentación Técnica
 
-## Descripción del Proyecto
-Este proyecto es una tienda online estática que se ejecuta en un servidor web desarrollado con Node.js sin utilizar frameworks de alto nivel como Express. La aplicación sirve archivos HTML, CSS, JavaScript e imágenes estáticas desde el directorio `public`. Además, cuenta con una página de error 404 y una funcionalidad opcional de listado de archivos en la carpeta principal.
+## Descripción General
+Este proyecto implementa un servidor HTTP en Node.js utilizando el módulo `http` para servir archivos estáticos desde un directorio `public`. Además, proporciona una funcionalidad adicional para listar archivos en el directorio del proyecto cuando se accede a la ruta `/ls`.
 
 ## Tecnologías Utilizadas
 - **Node.js** (Módulos `http`, `fs`, `path`, `os`)
 - **HTML, CSS y JavaScript**
 - **Markdown** (para documentación)
+
+## Requisitos
+- Node.js (versión 12 o superior)
+
+## Descripción de los Módulos Utilizados
+- `http`: Creación del servidor HTTP.
+- `fs`: Lectura y manipulación de archivos.
+- `path`: Manejo de rutas de archivos y directorios.
+- `os`: Obtención de información del sistema, como la IP local.
 
 ## Estructura del Proyecto
 ```
@@ -30,13 +39,135 @@ P1/
 ├── tienda.js
 ```
 
-## Instalación y Ejecución
-1. Tener instalado **Node.js** en tu sistema.
-2. Coloca todos los archivos en una carpeta y accede a ella desde la terminal.
-3. Ejecuta el servidor con:
-   ```sh
-   node tienda.js
-   ```
+# Documentación Técnica - Servidor HTTP en Node.js
+
+## Explicación del Código
+
+### 1. Importación de módulos
+```js
+const http = require('http');
+const fs = require('fs');
+const path = require('path');
+const os = require('os');
+```
+Se importan los módulos necesarios para manejar la creación del servidor, el sistema de archivos, las rutas y la obtención de información del sistema.
+
+### 2. Definición de constantes
+```js
+const PORT = 8001;
+const ROOT_DIR = path.join(__dirname, 'public');
+```
+- `PORT`: Puerto en el que se ejecuta el servidor.
+- `ROOT_DIR`: Directorio donde se encuentran los archivos estáticos a servir.
+
+### 3. Obtención de la IP local
+```js
+function getLocalIP() {
+    const interfaces = os.networkInterfaces();
+    for (const iface of Object.values(interfaces)) {
+        for (const config of iface) {
+            if (config.family === 'IPv4' && !config.internal) {
+                return config.address;
+            }
+        }
+    }
+    return 'localhost';
+}
+```
+Esta función recorre las interfaces de red del sistema y devuelve la IP local de la máquina.
+
+### 4. Definición de tipos MIME
+```js
+const mimeTypes = {
+    '.html': 'text/html',
+    '.css': 'text/css',
+    '.js': 'application/javascript',
+    '.png': 'image/png',
+    '.jpg': 'image/jpeg',
+    '.jpeg': 'image/jpeg',
+    '.gif': 'image/gif',
+    '.ico': 'image/x-icon'
+};
+```
+Se define un objeto con los tipos MIME asociados a extensiones de archivos comunes.
+
+### 5. Creación del servidor HTTP
+```js
+const server = http.createServer((req, res) => {
+```
+Se crea el servidor HTTP que maneja las peticiones entrantes.
+
+#### a) Normalización de la URL y obtención de la ruta del archivo solicitado
+```js
+let sanitizedPath = path.normalize(req.url).replace(/^(\.\.[/\\])+/, '');
+let filePath = path.join(ROOT_DIR, sanitizedPath);
+```
+Se normaliza la ruta solicitada para prevenir ataques de acceso a archivos fuera del directorio permitido.
+
+#### b) Listado de archivos al acceder a `/ls`
+```js
+if (req.url === '/ls') {
+    fs.readdir(__dirname, (err, files) => {
+        if (err) {
+            res.writeHead(500, { 'Content-Type': 'text/plain' });
+            return res.end('500 - Error interno del servidor');
+        }
+```
+Si la ruta solicitada es `/ls`, se listan los archivos del directorio del proyecto y se genera una página HTML con enlaces a los mismos.
+
+#### c) Manejo de la página principal (`index.html`)
+```js
+if (req.url === '/' || req.url === '/index.html') {
+    filePath = path.join(ROOT_DIR, "index.html");
+}
+```
+Si el usuario accede a la ruta `/`, se redirige a `index.html`.
+
+#### d) Determinación del tipo de contenido
+```js
+const extname = path.extname(filePath);
+const contentType = mimeTypes[extname] || 'application/octet-stream';
+```
+Se obtiene la extensión del archivo y se determina el tipo de contenido a devolver en la respuesta HTTP.
+
+#### e) Lectura y respuesta con el archivo solicitado
+```js
+fs.readFile(filePath, (err, data) => {
+    if (err) {
+        if (err.code === 'ENOENT') {
+            const notFoundPage = path.join(ROOT_DIR, "404.html");
+            fs.readFile(notFoundPage, (err404, data404) => {
+                if (err404) {
+                    res.writeHead(404, { 'Content-Type': 'text/plain' });
+                    res.end('404 - Página no encontrada');
+                } else {
+                    res.writeHead(404, { 'Content-Type': 'text/html' });
+                    res.end(data404, 'utf-8');
+                }
+            });
+        } else {
+            res.writeHead(500, { 'Content-Type': 'text/plain' });
+            res.end('500 - Error interno del servidor');
+        }
+    } else {
+        res.writeHead(200, { 'Content-Type': contentType });
+        res.end(data, 'utf-8');
+    }
+});
+```
+El servidor intenta leer el archivo solicitado y, en caso de error, maneja respuestas 404 y 500.
+
+### 6. Inicio del servidor
+```js
+server.listen(PORT, '0.0.0.0', () => {
+    const localIP = getLocalIP();
+    console.log(`Servidor disponible en:`);
+    console.log(`➤ Local:   http://localhost:${PORT}`);
+    console.log(`➤ Red:     http://${localIP}:${PORT}`);
+});
+```
+El servidor escucha en todas las interfaces de red y muestra las URLs de acceso en consola.
+
 4. Accede a la tienda en el navegador:
    - **Localmente:** `http://localhost:8001`
    - **En la red:** `http://[IP_LOCAL]:8001`
