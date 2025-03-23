@@ -33,11 +33,11 @@ Mi equipo es un portatil, en concreto este [MODELO](https://es.msi.com/Laptop/Ka
 > [!NOTE]  
 > S.O: WINDOWS 10 
 
-#AUTOR
+# AUTOR
 
 [hzhou2021](https://github.com/hzhou2021)
 
-#LICENCIA 
+# LICENCIA 
 ![I](https://github.com/hzhou2021/LTAW-Practicas/blob/main/P0/wiki/Logo-cc-by-sa.svg)
 
 
