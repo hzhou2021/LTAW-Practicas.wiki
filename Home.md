@@ -28,5 +28,5 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
 Hola! Soy Franchesco Zhou, naci en italia y me encuentro actualmente en españa, estudiando una ingenieria de telecomunicaciones especializada en audio y video. 
 
 # Mi contacto 
-![imagen](https://www.linkedin.com/?trk=article-ssr-frontend-pulse_nav-header-logo)
+![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
 
