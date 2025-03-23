@@ -8,8 +8,8 @@
 # Contenido
  * [CV](#CV)
  * [EQUIPO](#Mi-EQUIPO)
- * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
- * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
+ * 
+ * 
  * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
  * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la  *  *  
  * licencia libre CC-By-SA)
@@ -33,7 +33,8 @@ Me encanta el mundo de los videojuegos, principalmente juego a juegos competitiv
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hzhou04/)
 
 # Mi EQUIPO 
-|         | ESPECIFICACIOENS |
+Mi equipo es un portatil, en concreto este [MODELO](https://es.msi.com/Laptop/Katana-GF66-11UX/Specification)
+| COMPONENTES PRINCIPALES | ESPECIFICACIOENS |
 |---------|------------------|
 |  PANTALLA |   15.6" FHD (1920*1080), 144Hz 72%NTSC IPS-Level   |
 |  DISCO |   1TB NVMe PCIe Gen3x4 SSD   |
