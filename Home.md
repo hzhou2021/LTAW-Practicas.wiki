@@ -33,7 +33,6 @@ Me encanta el mundo de los videojuegos, principalmente juego a juegos competitiv
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hzhou04/)
 
 # EQUIPO 
-|---------|------------------|
 |         | ESPECIFICACIOENS |
 |---------|------------------|
 |  PANTALLA |   15.6" FHD (1920*1080), 144Hz 72%NTSC IPS-Level   |
