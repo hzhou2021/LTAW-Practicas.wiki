@@ -20,6 +20,7 @@ Me encanta el mundo de los videojuegos, principalmente juegos competitivos como 
 ### Pequeños protectos que he hecho:
 
 [Aplicacioens WEB](https://github.com/hzhou2021/2023-2024-CSAAI-Practicas)  
+![JUEGO4](https://github.com/hzhou2021/LTAW-Practicas/blob/main/P0/wiki/pokemon.PNG)
 [Aplicaciones 3D](https://github.com/hzhou2021/GyV3D)
 
 ### Mi contacto 
