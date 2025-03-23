@@ -7,8 +7,8 @@
 
 # Contenido
  * [CV](#CV)
- * [Contacto](#Mi-contacto)
- * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
+ * 
+ * 
  * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
  * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
  * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
@@ -26,6 +26,9 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
 
 # CV
 Hola! Soy Franchesco Zhou, naci en italia y me encuentro actualmente en españa, estudiando una ingenieria de telecomunicaciones especializada en audio y video. 
+
+### Mis aficiones
+Me encanta el mundo de los videojuegos, principalmente juego a juegos competitivos como el ![counter strike](https://img.shields.io/badge/Counter_Strike-000000?style=for-the-badge&logo=counter-strike&logoColor=white) y el league of legends
 
 ### Mi contacto 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hzhou04/)
