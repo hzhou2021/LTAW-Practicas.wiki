@@ -7,7 +7,7 @@
 
 # Contenido
  * [CV](#CV)
- * 
+ * [Contacto](# Mi contacto)
  * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
  * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
  * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
@@ -27,5 +27,6 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
 # CV
 Hola! Soy Franchesco Zhou, naci en italia y me encuentro actualmente en españa, estudiando una ingenieria de telecomunicaciones especializada en audio y video. 
 
+# Mi contacto 
 ![imagen](https://www.linkedin.com/?trk=article-ssr-frontend-pulse_nav-header-logo)
 
