@@ -17,11 +17,11 @@ Hola! Soy **Franchesco Zhou**, nací en *italia* y me encuentro actualmente en e
 ### Mis aficiones
 Me encanta el mundo de los videojuegos, principalmente juegos competitivos como  ![counter strike](https://img.shields.io/badge/Counter_Strike-000000?style=for-the-badge&logo=counter-strike&logoColor=white)
 
-### Pequeños protectos que he hecho:
+### Pequeños proyectos que he hecho:
 
-[Aplicacioens WEB](https://github.com/hzhou2021/2023-2024-CSAAI-Practicas)  
+[Juego](https://hzhou2021.github.io/2023-2024-CSAAI-Practicas/P4/)  
 ![JUEGO4](https://github.com/hzhou2021/LTAW-Practicas/blob/main/P0/wiki/pokemon.PNG)
-[Aplicaciones 3D](https://github.com/hzhou2021/GyV3D)
+[Vlog de Po](https://hzhou2021.github.io/2023-2024-CSAAI-Practicas/P1/)  
 
 ### Mi contacto 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hzhou04/)
