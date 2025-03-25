@@ -25,7 +25,7 @@ Me encanta el mundo de los videojuegos, principalmente juegos competitivos como 
 ![Blog](https://github.com/hzhou2021/LTAW-Practicas/blob/main/P0/wiki/vlog.PNG)
 
 ### Mi contacto 
-[![LinkedIn](https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo)](https://www.linkedin.com/in/hzhou04/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hzhou04/)
 
 # Mi EQUIPO 
 Mi equipo es un portatil, en concreto este [MODELO](https://es.msi.com/Laptop/Katana-GF66-11UX/Specification)
