@@ -1,8 +1,3 @@
-¡Perfecto! Aquí tienes la documentación técnica y el manual de usuario en el **formato exacto** que me mostraste, pero adaptado al nuevo proyecto de la tienda con todas las especificaciones de la práctica 2:
-
----
-
-```markdown
 # Documentación Técnica
 
 ## Descripción General
@@ -175,5 +170,3 @@ Haz clic en el botón "Salir" para cerrar sesión y eliminar la cookie del naveg
 
 ---
 ```
-
-¿Te gustaría que también lo adapte a un segundo documento separado solo como *manual de usuario*, si se requiere presentarlo por separado?
