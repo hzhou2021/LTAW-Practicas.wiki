@@ -138,8 +138,8 @@ Bienvenido a **V-Games**, la tienda online donde podrás explorar juegos, inicia
 ## Iniciar Sesión
 1. Haz clic en el ícono 👤 de la cabecera.
 2. Introduce tus credenciales:
-   - Usuario: `usuario`
-   - Clave: `abcd`
+   - Usuario: `usuario1`
+   - Clave: `1234`
 3. Si es correcto, verás tu nombre y el icono del carrito.
 
 ## Buscar Productos
