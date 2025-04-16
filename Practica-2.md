@@ -120,7 +120,6 @@ function getLocalIP() {
 - ✔️ **Control de stock**: al realizar finalizar la compra se decrementa el stock y se almacene en la base de datos. Si el stock de un producto es 0, no aparecer la opción de añadir al carrito.
 - ✔️ **Carrito**: Muestra en la parte superior derecha el número de productos añadidos en este mismo instante y cada usuario tendrá un carrito propio. 
 - ✔️ **Checkout dinámico**: resumen de compra, eliminación de productos, y total actualizado.
-- ✔️ Uso de cookies seguras con `HttpOnly` y `SameSite=Strict`
 
 ---
 
