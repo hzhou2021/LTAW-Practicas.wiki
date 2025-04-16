@@ -104,23 +104,21 @@ function getLocalIP() {
 ---
 
 ## Funcionalidades Principales
-- Login y logout con validación desde fichero JSON.
-- Carrito de compras persistente por usuario.
-- Checkout con formulario y validación de stock.
-- Búsqueda con autocompletado desde el cliente.
-- Visualización de productos por página individual.
-- Almacenamiento de pedidos en `tienda.json`.
+- Base de datos en fichero JSON con usuarios, productos y pedidos
+- Front-end con una página principal y sus respectivas páginas para cada producto (6). También tiene un login y un checkout.
+- Usuarios En la tienda debe haber al menos dos usuarios: root y otro, que ya están previamente registrados y son los que usaremos para las pruebas. La primera vez que te conectas la tienda mostrará su página principal, donde estará la opción de acceder a tu cuenta (login). Si no has accedido a tu cuenta no podrás realizar ninguna compra, aunque sí navegador por ella de forma anónima
+- Login El acceso a tu cuenta se hará mediante una opción disponible en la página principal. Al acceder a esa opción se pedirá que introduzcas el nombre del usuario. Si el usuario es correcto, aparecerá la página principal y se te indicará que estás conectado como el usuario tal (por simplicidad el acceso será sólo con el nombre del usuario. Pedir un password se deja como mejora)
+- Carrito de la compra Se implementará un carrito de la compra donde se irán añadiendo todos los productos. Para simplificar, no habrá opción de quitar del carrito
+- Procesamiento de la compra Una vez que el usuario ya ha metido productos en el carrito, pinchará en una opción para finalizar la compra. La tienda mostrará una página con el contenido actual del carrito y un formulario para solicituar al usuario los siguientes datos adicionales: dirección de envío y número de tarjeta
+- Búsqueda con autocompletado La página principal debe ofrecer la opción de buscar un producto mediante una caja de búsqueda. Al escribir 3 ó más caracteres, aparecerá un menú desplegable con las opciones posibles. Al apretar el botón de buscar se enviará esta inforamción, y el servidor devolverá una página con información sobre el producto (o ir directamente a la página del producto)
 
 ---
 
 ## Mejoras Implementadas
 - ✔️ Login con usuario y **contraseña** (campo nuevo en `tienda.json`)
-- ✔️ **Control de stock**: no se puede comprar si no hay unidades disponibles
-- ✔️ **Checkout dinámico**: resumen de compra, eliminación de productos, y total actualizado
-- ✔️ **Buscador autocompletado** con redirección directa al producto
-- ✔️ Página 404 con diseño e imagen ilustrativa
-- ✔️ Listado de archivos en `/ls`
-- ✔️ Diseño limpio y organizado
+- ✔️ **Control de stock**: al realizar finalizar la compra se decrementa el stock y se almacene en la base de datos. Si el stock de un producto es 0, no aparecer la opción de añadir al carrito.
+- ✔️ **Carrito**: Muestra en la parte superior derecha el número de productos añadidos en este mismo instante y cada usuario tendrá un carrito propio. 
+- ✔️ **Checkout dinámico**: resumen de compra, eliminación de productos, y total actualizado.
 - ✔️ Uso de cookies seguras con `HttpOnly` y `SameSite=Strict`
 
 ---
