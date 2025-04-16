@@ -1,7 +1,7 @@
 # Documentación Técnica
 
 ## Descripción General
-Este proyecto implementa una tienda online llamada **V-Games**, desarrollada con Node.js utilizando el módulo `http`. Sirve archivos estáticos desde un directorio `public`, gestiona usuarios y productos desde un fichero `tienda.json` y permite login, carrito de compras, checkout y búsqueda con autocompletado.
+Este proyecto implementa una tienda online llamada V-Games, desarrollada con Node.js utilizando el módulo http. Genera páginas HTML de forma dinámica a partir de los datos en el fichero tienda.json, incluyendo productos, usuarios y pedidos. Además, sirve recursos estáticos desde el directorio public, y permite funcionalidades como login, carrito de compras, checkout y búsqueda con autocompletado.
 
 ## Tecnologías Utilizadas
 - **Node.js** (`http`, `fs`, `path`, `os`)
@@ -17,7 +17,6 @@ Este proyecto implementa una tienda online llamada **V-Games**, desarrollada con
 - `fs`: Lectura y escritura de archivos.
 - `path`: Resolución de rutas de archivo.
 - `os`: Detección de la IP local.
-- `URLSearchParams`: Parseo de datos POST.
 
 ## Estructura del Proyecto
 ```
@@ -25,7 +24,9 @@ V-Games/
 ├── public/
 │   ├── styles.css
 │   ├── checkout.css
-│   └── imágenes/
+│   ├── styles_404.css
+│   ├── imágenes
+│   └── favicon.ico
 ├── tienda.js
 ├── tienda.json
 ```
