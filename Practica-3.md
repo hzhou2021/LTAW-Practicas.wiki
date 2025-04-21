@@ -10,6 +10,7 @@ Esta aplicación de chat en tiempo real permite a múltiples usuarios comunicars
 - HTML, CSS y JavaScript en el cliente
 
 ## Estructura del Proyecto
+```
 CHAT/
 ├── node_modules  
 ├── public/  
@@ -18,3 +19,4 @@ CHAT/
 │   ├── styles.css # Estilos  
 │    └── sonido_notificacion.mp3 # Sonido de notificación  
 ├── chat.js (servidor)  
+```
