@@ -58,7 +58,7 @@ CHAT/
 - **Lista actualizada de usuarios conectados**
 
 ## Cómo Ejecutar el Proyecto
-npm install
+npm install  
 node chat.js
 
 # Manual de Usuario - Chat Web
