@@ -1,4 +1,4 @@
-# Documentación Técnica
+# Documentación Técnica - V-Games
 
 ## Descripción General
 Este proyecto implementa una tienda online llamada V-Games, desarrollada con Node.js utilizando el módulo http. Genera páginas HTML de forma dinámica a partir de los datos en el fichero tienda.json, incluyendo productos, usuarios y pedidos. Además, sirve recursos estáticos desde el directorio public, y permite funcionalidades como login, carrito de compras, checkout y búsqueda con autocompletado.
@@ -32,8 +32,6 @@ V-Games/
 ```
 
 ---
-
-# Documentación Técnica - V-Games
 
 ## Explicación del Código
 
