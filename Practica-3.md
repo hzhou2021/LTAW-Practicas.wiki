@@ -102,6 +102,4 @@ Al ingresar, se te asignará un nombre automático como "Usuario-XXXX", visible 
 - Usa `Shift + Enter` para saltos de línea sin enviar el mensaje.
 - Mantén abierta la pestaña del navegador para continuar conectado.
 
----
-
 
