@@ -12,8 +12,8 @@ Esta aplicación de chat en tiempo real permite a múltiples usuarios comunicars
 ## Estructura del Proyecto
 ├── node_modules  
 ├── public/  
-│   ├── index.html # Interfaz del cliente   
-│   ├── script.js # Lógica cliente   
-│   ├── styles.css # Estilos  
-│   └── sonido_notificacion.mp3 # Sonido de notificación  
+│    ├── index.html # Interfaz del cliente   
+│    ├── script.js # Lógica cliente   
+│    ├── styles.css # Estilos  
+│    └── sonido_notificacion.mp3 # Sonido de notificación  
 ├── chat.js (servidor)  
