@@ -58,7 +58,6 @@ CHAT/
 - **Lista actualizada de usuarios conectados**
 
 ## Cómo Ejecutar el Proyecto
-```bash
 npm install
 node chat.js
 
