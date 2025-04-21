@@ -67,7 +67,7 @@ node chat.js
 Bienvenido al Chat Web. Esta aplicación te permite comunicarte en tiempo real con otros usuarios desde tu navegador.
 
 ## Acceso
-Abre tu navegador e ingresa a la siguiente URL:
+Abre tu navegador e ingresa a la siguiente URL: http://localhost:8009 o http://LocalIP:8009
 
 
 ## Interfaz Principal
