@@ -93,14 +93,9 @@ Al ingresar, se te asignará un nombre automático como "Usuario-XXXX", visible 
 - `/nick nuevo_nombre`: Cambia tu nombre.
 - `/dm nombre_usuario mensaje`: Envia un mensaje privado a ese usuario.
 
-### Funcionalidades Avanzadas
-- **Mensajes Privados**: Usa `/dm` para hablar en privado con alguien.
-- **Sonidos de notificación**: Se reproducen al recibir mensajes.
-- **Indicador de escritura**: Verás cuándo alguien está escribiendo.
-- **Lista de usuarios conectados**: Se actualiza en tiempo real.
-
 ## Consejos
 - Usa `Shift + Enter` para saltos de línea sin enviar el mensaje.
 - Mantén abierta la pestaña del navegador para continuar conectado.
+- Si cierras o reinicias la página se borrará todo los mensajes y te conectarás como un nuevo usuario.
 
 
