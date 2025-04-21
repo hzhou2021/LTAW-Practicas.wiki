@@ -61,6 +61,8 @@ CHAT/
 npm install  
 node chat.js
 
+---
+
 # Manual de Usuario - Chat Web
 
 ## Introducción
