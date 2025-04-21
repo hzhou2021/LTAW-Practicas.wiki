@@ -10,6 +10,7 @@ Esta aplicación de chat en tiempo real permite a múltiples usuarios comunicars
 - HTML, CSS y JavaScript en el cliente
 
 ## Estructura del Proyecto
+CHAT/
 ├── node_modules  
 ├── public/  
 │   ├── index.html # Interfaz del cliente   
