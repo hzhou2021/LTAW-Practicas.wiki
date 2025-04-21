@@ -17,6 +17,8 @@ CHAT/
 │   ├── index.html # Interfaz del cliente   
 │   ├──script.js # Lógica cliente   
 │   ├── styles.css # Estilos  
-│    └── sonido_notificacion.mp3 # Sonido de notificación  
+│   └── sonido_notificacion.mp3 # Sonido de notificación  
 ├── chat.js (servidor)  
+├── package-lock.json
+├── package.json
 ```
