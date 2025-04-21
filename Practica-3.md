@@ -195,7 +195,7 @@ node chat.js
 
 3. Abrir en el navegador:
 ```
-http://localhost:8009
+http://localhost:8009 o http://[IP_LOCAL]:8009
 ```
 
 ---
@@ -206,8 +206,7 @@ http://localhost:8009
 Bienvenido al Chat Web. Esta aplicación te permite comunicarte en tiempo real con otros usuarios desde tu navegador.
 
 ## Acceso
-Abre tu navegador e ingresa a la siguiente URL: http://localhost:8009 o http://LocalIP:8009
-
+Abre tu navegador e ingresa a la siguiente URL: http://localhost:8009 o http://[IP_LOCAL]:8009
 
 ## Interfaz Principal
 - **Panel izquierdo**: Lista de usuarios conectados y chats disponibles.
