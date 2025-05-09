@@ -131,7 +131,7 @@ Se gestionan todos los eventos relacionados con los clientes:
 
 ```js
 function sendTestMessage(msg) {
-io.emit('message', msg);
+  io.emit('message', msg);
 }
 ```
 Función exportada que permite al proceso principal (Electron) enviar un mensaje a todos los clientes.
@@ -158,7 +158,7 @@ Se actualiza la interfaz con la información del servidor y se genera un QR con 
 
 ```js
 testBtn.addEventListener('click', () => {
-ipcRenderer.send('send-test-message', "Mensaje de prueba...");
+  ipcRenderer.send('send-test-message', "Mensaje de prueba...");
 });
 ```
 Al pulsar el botón en la interfaz, se envía un evento al proceso principal para que este reenvíe el mensaje a todos los clientes.
