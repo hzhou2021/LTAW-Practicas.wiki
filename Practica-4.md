@@ -17,6 +17,8 @@ Esta aplicación convierte un servidor de chat web en una aplicación de escrito
 
 ## Estructura del Proyecto
 
+
+```
 electron-chat-app/
 ├── main.js # Proceso principal de Electron
 ├── chatServer.js # Lógica del servidor Socket.IO
@@ -30,6 +32,7 @@ electron-chat-app/
 │ ├── renderer.js
 │ └── style.css
 
+```
 
 ---
 
