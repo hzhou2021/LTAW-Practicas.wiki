@@ -35,31 +35,156 @@ electron-chat-app/
 ```
 
 ---
-
 ## Explicación del Código
 
-### `main.js` - Proceso Principal
+---
 
-- Inicia la aplicación Electron.
-- Lanza el servidor del chat importando `chatServer.js`.
-- Crea la ventana de administración (`BrowserWindow`) con Node.js habilitado.
-- Usa `ipcMain` para recibir eventos desde el renderer (por ejemplo, botón de prueba).
-- Envía información como versiones y dirección IP al renderer.
+### `main.js` – Proceso Principal de Electron
 
-### `chatServer.js` - Servidor de Chat
+Este archivo representa el **punto de entrada** de la aplicación. Controla tanto la interfaz gráfica (ventana) como el lanzamiento del servidor de chat.
 
-- Levanta un servidor Express y un Socket.IO en el puerto 8009.
-- Sirve el cliente web desde la carpeta `public/`.
-- Administra usuarios, mensajes, comandos (`/help`, `/nick`, `/dm`, etc.).
-- Exporta funciones para emitir mensajes globales desde el proceso principal.
+```js
+const { app, BrowserWindow, ipcMain } = require('electron');
+const { startChatServer, sendTestMessage } = require('./chatServer');
+```
+Se importa el núcleo de Electron y las funciones del módulo `chatServer.js`.
 
-### `renderer.js` - Proceso de Renderizado
+```js
+app.whenReady().then(() => { ... });
+```
+Este evento se ejecuta cuando Electron está listo. Dentro de este bloque:
+- Se lanza el servidor del chat.
+- Se abre una ventana gráfica para la interfaz de administración.
 
-- Recibe la información enviada desde `main.js` (versiones, URL).
-- Muestra dicha información en la interfaz (`index.html`).
-- Genera un código QR escaneable con la URL del servidor.
-- Muestra mensajes del administrador en un log visual.
-- Permite enviar mensajes de prueba al servidor con un botón.
+```js
+const win = new BrowserWindow({
+  width: 800,
+  height: 600,
+  webPreferences: {
+    nodeIntegration: true,
+    contextIsolation: false
+  }
+});
+```
+Se crea una ventana con acceso a Node.js desde el proceso de renderizado (necesario para usar `process`, `ipcRenderer`, etc.).
+
+```js
+win.loadFile('renderer/index.html');
+```
+Se carga el archivo HTML que contiene la GUI del administrador del servidor.
+
+```js
+win.webContents.send('server-info', {...});
+```
+Una vez que la ventana está lista, se envía al render información útil como:
+- Versiones de Node, Electron y Chrome.
+- IP y puerto del servidor.
+
+```js
+ipcMain.on('send-test-message', (event, msg) => {
+  sendTestMessage(msg);
+});
+```
+Se recibe un mensaje desde el render (por ejemplo, al hacer clic en un botón), y se reenvía a todos los clientes conectados al chat mediante `Socket.IO`.
+
+---
+
+### `chatServer.js` – Lógica del Servidor
+
+Este archivo contiene la lógica principal del servidor de chat, y se expone como módulo reutilizable.
+
+```js
+const express = require('express');
+const http = require('http');
+const socketIO = require('socket.io');
+```
+Se importan los módulos necesarios para crear el servidor web y de WebSockets.
+
+```js
+const app = express();
+const server = http.createServer(app);
+const io = socketIO(server);
+```
+Se configura Express como servidor HTTP y se conecta con `Socket.IO`.
+
+```js
+app.use(express.static(__dirname + '/public'));
+```
+Se sirve la carpeta `public/` como sitio web para los clientes que se conecten desde un navegador.
+
+```js
+let users = {};
+```
+Estructura para almacenar los usuarios conectados y su información.
+
+```js
+io.on('connection', (socket) => {
+  // Asignación de nickname, eventos de conexión, mensajes y desconexión
+});
+```
+Se gestionan todos los eventos relacionados con los clientes:
+ - Asignación de nombre automático.
+ - Difusión de mensajes generales y privados.
+ - Recepción de comandos como `/nick`, `/list`, `/dm`, etc.
+ - Estado de escritura (`typing`).
+ - Desconexiones.
+
+```js
+function sendTestMessage(msg) {
+io.emit('message', msg);
+}
+```
+Función exportada que permite al proceso principal (Electron) enviar un mensaje a todos los clientes.
+
+---
+
+### `renderer.js` – Interfaz de Administración
+
+Este script se ejecuta dentro de la ventana principal de Electron y gestiona la interacción visual del usuario con el sistema.
+
+```js
+const { ipcRenderer } = require('electron');
+const QRCode = require('qrcode');
+```
+Se importa `ipcRenderer` para comunicarse con `main.js`.
+Se importa `qrcode` para generar códigos QR dinámicamente.
+
+```js
+ipcRenderer.on('server-info', (event, data) => {
+  // Mostrar versiones, IP, puerto y generar el QR
+});
+```
+Se actualiza la interfaz con la información del servidor y se genera un QR con la URL de conexión.
+
+```js
+testBtn.addEventListener('click', () => {
+ipcRenderer.send('send-test-message', "Mensaje de prueba...");
+});
+```
+Al pulsar el botón en la interfaz, se envía un evento al proceso principal para que este reenvíe el mensaje a todos los clientes.
+
+```js
+archEl.textContent = process.arch;
+platformEl.textContent = process.platform;
+cwdEl.textContent = process.cwd();
+```
+Muestra información del entorno del sistema directamente desde el proceso de Node.js.
+
+```js
+function addMessageToLog(text) { ... }
+```
+Añade líneas al área de log visual en la interfaz de administración.
+
+---
+
+### `public/index.html` y `script.js` – Cliente Web del Chat
+
+- El archivo `index.html` define la interfaz del cliente.
+- `script.js` gestiona toda la lógica del lado cliente:
+  - Recepción de mensajes y notificaciones.
+  - Ejecución de comandos.
+  - Comunicación con el servidor mediante `Socket.IO`.
+  - Indicadores de escritura, lista de usuarios, chats privados, etc.
 
 ---
 
