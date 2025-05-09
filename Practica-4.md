@@ -133,7 +133,7 @@ Al iniciar la app, se abrirá una ventana con:
 - Cambiar de nombre de usuario con `/nick`.
 - Ver quién está conectado con `/list`.
 - Enviar mensajes privados con `/dm usuario mensaje`.
-- Ver un indicador de “usuario está escribiendo...”.
+- Para ver todos los comandos y más usa `/help`.
 
 ---
 
