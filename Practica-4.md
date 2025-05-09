@@ -103,7 +103,6 @@ Esta aplicación te permite iniciar un servidor de chat local fácilmente. Podr�
 3. Abre una terminal en el directorio del proyecto.
 4. Ejecuta los siguientes comandos:
 
-```bash
 npm install
 npm start
 
